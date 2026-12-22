@@ -23,11 +23,14 @@ import time
 from datetime import datetime, timezone
 
 PRIORITY_SLUGS = [
+    "egg-paper.json",
     "egg-purpur.json",
+    "egg-vanilla-minecraft.json",
     "egg-fabric.json",
     "egg-vanilla-bedrock.json",
     "egg-velocity.json",
     "egg-five-m.json",
+    "egg-counter--strike2.json",
     "egg-rust.json",
     "egg-valheim.json",
     "egg-palworld.json",
@@ -36,6 +39,9 @@ PRIORITY_SLUGS = [
     "egg-project-zomboid.json",
     "egg-7-days-to-die.json",
     "egg-garry-s-mod--reworked.json",
+    "egg-team-fortress2.json",
+    "egg-left4-dead2.json",
+    "egg-open-m-p.json",
     "egg-unturned.json",
     "egg-core-keeper.json",
     "egg-satisfactory.json",

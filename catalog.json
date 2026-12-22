@@ -1,14 +1,14 @@
 {
   "generated_at": "2026-12-22T00:30:27Z",
-  "total_eggs": 246,
+  "total_eggs": 249,
   "categories": {
     "fps": 22,
     "gta": 9,
     "minecraft/bedrock": 7,
-    "minecraft/java": 32,
+    "minecraft/java": 34,
     "minecraft/proxy": 8,
     "sandbox": 43,
-    "source": 11,
+    "source": 12,
     "standalone": 25,
     "steamcmd": 42,
     "survival": 42,
@@ -806,6 +806,20 @@
       "status": "Schema & image validated — live VPS test queued"
     },
     {
+      "name": "Paper",
+      "category": "minecraft/java",
+      "path": "eggs/minecraft/java/egg-paper.json",
+      "upstream_repo": "pterodactyl/panel",
+      "upstream_path": "database/Seeders/eggs/minecraft/egg-paper.json",
+      "converted_from_plcn": false,
+      "fixes": [],
+      "min_ram": "4 GB",
+      "min_disk": "15 GB",
+      "runtime_image": "ghcr.io/pterodactyl/yolks:java_21",
+      "install_image": "ghcr.io/pterodactyl/installers:alpine",
+      "status": "Schema & image validated — live VPS test queued"
+    },
+    {
       "name": "Purpur",
       "category": "minecraft/java",
       "path": "eggs/minecraft/java/egg-purpur.json",
@@ -987,6 +1001,20 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
+      "status": "Schema & image validated — live VPS test queued"
+    },
+    {
+      "name": "Vanilla Minecraft",
+      "category": "minecraft/java",
+      "path": "eggs/minecraft/java/egg-vanilla-minecraft.json",
+      "upstream_repo": "pterodactyl/panel",
+      "upstream_path": "database/Seeders/eggs/minecraft/egg-vanilla-minecraft.json",
+      "converted_from_plcn": false,
+      "fixes": [],
+      "min_ram": "4 GB",
+      "min_disk": "15 GB",
+      "runtime_image": "ghcr.io/pterodactyl/yolks:java_21",
+      "install_image": "ghcr.io/pterodactyl/installers:alpine",
       "status": "Schema & image validated — live VPS test queued"
     },
     {
@@ -1855,6 +1883,20 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:games_source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
+      "status": "Schema & image validated — live VPS test queued"
+    },
+    {
+      "name": "Team Fortress 2",
+      "category": "source",
+      "path": "eggs/source/egg-team-fortress2.json",
+      "upstream_repo": "pterodactyl/panel",
+      "upstream_path": "database/Seeders/eggs/source-engine/egg-team-fortress2.json",
+      "converted_from_plcn": false,
+      "fixes": [],
+      "min_ram": "4 GB",
+      "min_disk": "20 GB",
+      "runtime_image": "ghcr.io/pterodactyl/games:source",
+      "install_image": "ghcr.io/pterodactyl/installers:debian",
       "status": "Schema & image validated — live VPS test queued"
     },
     {

@@ -1,6 +1,6 @@
 # Game Server Eggs Catalog
 
-Complete index of **246 game and voice server eggs** in `PTDL_v2` format (compatible with both **Pterodactyl** and **Pelican** panels).
+Complete index of **249 game and voice server eggs** in `PTDL_v2` format (compatible with both **Pterodactyl** and **Pelican** panels).
 
 Every egg in this catalog has passed automated `PTDL_v2` schema validation and live OCI/Docker registry manifest verification for both its installation and runtime images.
 
@@ -9,10 +9,10 @@ Every egg in this catalog has passed automated `PTDL_v2` schema validation and l
 - [FPS & Tactical Shooters](#fps-tactical-shooters) (22 eggs)
 - [GTA (FiveM, RedM, open.mp, SA-MP, MTA)](#gta-fivem-redm-open.mp-sa-mp-mta) (9 eggs)
 - [Minecraft (Bedrock Edition)](#minecraft-bedrock-edition) (7 eggs)
-- [Minecraft (Java Edition)](#minecraft-java-edition) (32 eggs)
+- [Minecraft (Java Edition)](#minecraft-java-edition) (34 eggs)
 - [Minecraft Proxies](#minecraft-proxies) (8 eggs)
 - [Sandbox & Building](#sandbox-building) (43 eggs)
-- [Source & GoldSrc (CS2, GMod, TF2, L4D2)](#source-goldsrc-cs2-gmod-tf2-l4d2) (11 eggs)
+- [Source & GoldSrc (CS2, GMod, TF2, L4D2)](#source-goldsrc-cs2-gmod-tf2-l4d2) (12 eggs)
 - [Other Standalone Games](#other-standalone-games) (25 eggs)
 - [Other SteamCMD Games](#other-steamcmd-games) (42 eggs)
 - [Survival & Open-World](#survival-open-world) (42 eggs)
@@ -93,6 +93,7 @@ Every egg in this catalog has passed automated `PTDL_v2` schema validation and l
 | **MohistMC** | [`egg-mohist.json`](eggs/minecraft/java/egg-mohist.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **NanoLimbo** | [`egg-nano-limbo.json`](eggs/minecraft/java/egg-nano-limbo.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **NeoForge** | [`egg-neo-forge.json`](eggs/minecraft/java/egg-neo-forge.json) | Pterodactyl & Pelican (`PTDL_v2`) | 6–8 GB | 25 GB | Schema & image validated — live VPS test queued |
+| **Paper** | [`egg-paper.json`](eggs/minecraft/java/egg-paper.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **Purpur** | [`egg-purpur.json`](eggs/minecraft/java/egg-purpur.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **Purpur-Geyser-Floodgate** | [`egg-purpur--geyser--floodgate.json`](eggs/minecraft/java/egg-purpur--geyser--floodgate.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **Quilt** | [`egg-quilt.json`](eggs/minecraft/java/egg-quilt.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
@@ -106,6 +107,7 @@ Every egg in this catalog has passed automated `PTDL_v2` schema validation and l
 | **Tekkit SMP** | [`egg-tekkit-smp.json`](eggs/minecraft/java/egg-tekkit-smp.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **The 1.12.2 Pack** | [`egg-the1-12-2-pack.json`](eggs/minecraft/java/egg-the1-12-2-pack.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **The 1.7.10 Pack** | [`egg-the1-7-10-pack.json`](eggs/minecraft/java/egg-the1-7-10-pack.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
+| **Vanilla Minecraft** | [`egg-vanilla-minecraft.json`](eggs/minecraft/java/egg-vanilla-minecraft.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 | **VanillaCord** | [`egg-vanilla-cord.json`](eggs/minecraft/java/egg-vanilla-cord.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 15 GB | Schema & image validated — live VPS test queued |
 
 ## Minecraft Proxies
@@ -183,6 +185,7 @@ Every egg in this catalog has passed automated `PTDL_v2` schema validation and l
 | **Insurgency: Sandstorm** | [`egg-insurgency--sandstorm.json`](eggs/source/egg-insurgency--sandstorm.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 20 GB | Schema & image validated — live VPS test queued |
 | **nmrih** | [`egg-nmrih.json`](eggs/source/egg-nmrih.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 20 GB | Schema & image validated — live VPS test queued |
 | **Open Fortress** | [`egg-open-fortress.json`](eggs/source/egg-open-fortress.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 20 GB | Schema & image validated — live VPS test queued |
+| **Team Fortress 2** | [`egg-team-fortress2.json`](eggs/source/egg-team-fortress2.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 20 GB | Schema & image validated — live VPS test queued |
 | **Team Fortress 2 Classic** | [`egg-team-fortress2-classic.json`](eggs/source/egg-team-fortress2-classic.json) | Pterodactyl & Pelican (`PTDL_v2`) | 4 GB | 20 GB | Schema & image validated — live VPS test queued |
 
 ## Other Standalone Games
