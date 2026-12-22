@@ -67,3 +67,7 @@ Need a VPS to run Pterodactyl or Pelican Wings? Compare VPS plans across regions
 ## License & Attribution
 
 Released under the [MIT License](LICENSE). All upstream eggs are sourced from MIT-licensed repositories in [pelican-eggs](https://github.com/pelican-eggs); see [LICENSES.md](LICENSES.md) for full attribution.
+
+## Live verification
+
+16 eggs are live-boot verified on a 4 GB NodeRings VPS (Paper, Purpur, Vanilla, Fabric, Bedrock, Velocity, Waterfall, Terraria, Factorio, open.mp, Mindustry, Mumble, TeamSpeak 3, Unturned, Valheim, Left 4 Dead 2). See [VERIFIED.md](VERIFIED.md) for times, images and fixes.

@@ -2,11 +2,11 @@
 """
 Automated live Docker verification harness for Pelican & Pterodactyl (PTDL_v2) eggs.
 
-Designed to run on a dedicated Ubuntu 24.04 VPS with Docker Engine installed.
+Designed to run on a dedicated Linux VPS with Docker Engine installed.
 For each egg:
   1. Creates an isolated temporary server directory (/mnt/server).
   2. Runs scripts.installation.container with scripts.installation.script and default egg variables.
-  3. Launches the egg's primary runtime container from docker_images with the expanded startup command.
+  3. Fixes permissions (mirrors Wings' container-user chown) and launches the egg's primary runtime container.
   4. Streams container logs until config.startup.done is observed (or startup timeout expires).
   5. Cleans up containers and temporary volumes, and writes verification-results.json.
 """
@@ -71,6 +71,22 @@ def parse_done_markers(egg: dict) -> list:
     return []
 
 
+def select_runtime_image(runtime_images: dict) -> str:
+    if not runtime_images:
+        return ""
+    first_val = next(iter(runtime_images.values()))
+    # Many Pelican Java eggs list Java 8 first (ascending order) while modern latest
+    # server builds require Java 21+. Prefer Java 21 if Java 8 is the first entry.
+    if "java_8" in first_val and len(runtime_images) > 1:
+        for pref in ("Java 25", "Java 21", "Java 17"):
+            if pref in runtime_images:
+                return runtime_images[pref]
+        for v in runtime_images.values():
+            if "java_21" in v:
+                return v
+    return first_val
+
+
 def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, server_memory: int, server_port: int):
     with open(egg_path, "r", encoding="utf-8") as fh:
         egg = json.load(fh)
@@ -81,7 +97,7 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
     inst_entrypoint = inst.get("entrypoint") or "bash"
     inst_script = inst.get("script") or ""
     runtime_images = egg.get("docker_images") or {}
-    runtime_container = next(iter(runtime_images.values()), "")
+    runtime_container = select_runtime_image(runtime_images)
 
     env = {
         "SERVER_MEMORY": str(server_memory),
@@ -94,9 +110,14 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
     for v in egg.get("variables") or []:
         k = v.get("env_variable")
         if k:
-            env[k] = str(v.get("default_value") or "")
+            val = str(v.get("default_value") or "")
+            rules = str(v.get("rules") or "")
+            if not val and "required" in rules and "PASSWORD" in k.upper():
+                val = "VerifyPass123"
+            env[k] = val
 
     workdir = tempfile.mkdtemp(prefix="nr-egg-")
+    os.chmod(workdir, 0o755)
     script_file = os.path.join(workdir, ".install.sh")
     server_dir = os.path.join(workdir, "server")
     os.makedirs(server_dir, exist_ok=True)
@@ -114,6 +135,8 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
         "boot_ok": False,
         "matched_done": None,
         "error": None,
+        "install_sec": 0,
+        "boot_sec": 0,
         "duration_sec": 0,
     }
     t0 = time.time()
@@ -121,14 +144,19 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
 
     try:
         # Step 1: Installation container
-        cmd = ["docker", "run", "--rm", "--name", f"{cname}-install", "-v", f"{server_dir}:/mnt/server", "-v", f"{script_file}:/tmp/install.sh:ro"]
+        cmd = [
+            "docker", "run", "--rm", "--name", f"{cname}-install",
+            "-v", f"{server_dir}:/mnt/server",
+            "-v", f"{script_file}:/tmp/install.sh:ro",
+        ]
         for k, v in env.items():
             cmd.extend(["-e", f"{k}={v}"])
         cmd.extend(["--entrypoint", inst_entrypoint, inst_container, "/tmp/install.sh"])
 
         proc = subprocess.run(cmd, capture_output=True, text=True, timeout=install_timeout)
+        result["install_sec"] = round(time.time() - t0, 1)
         if proc.returncode != 0:
-            result["error"] = f"install exited {proc.returncode}: {(proc.stderr or proc.stdout)[-400:]}"
+            result["error"] = f"install exited {proc.returncode}: {(proc.stderr or proc.stdout)[-600:]}"
             return result
         result["install_ok"] = True
 
@@ -138,11 +166,15 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
             with open(eula_path, "w", encoding="utf-8") as ef:
                 ef.write("eula=true\n")
 
+        # Mirror Wings' post-install permission handoff so non-root runtime containers can write
+        subprocess.run(["chmod", "-R", "a+rwX", server_dir], check=False)
+
         # Step 2: Runtime container
+        t_boot = time.time()
         expanded = expand_startup(egg.get("startup", ""), env)
         done_markers = parse_done_markers(egg)
         rcmd = [
-            "docker", "run", "-d", "--name", cname,
+            "docker", "run", "-d", "-i", "-t", "--name", cname,
             "-v", f"{server_dir}:/home/container",
             "-w", "/home/container",
             "-e", f"STARTUP={expanded}",
@@ -153,10 +185,12 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
 
         rproc = subprocess.run(rcmd, capture_output=True, text=True, timeout=60)
         if rproc.returncode != 0:
-            result["error"] = f"runtime start failed: {rproc.stderr[-300:]}"
+            result["boot_sec"] = round(time.time() - t_boot, 1)
+            result["error"] = f"runtime start failed: {rproc.stderr[-400:]}"
             return result
 
         deadline = time.time() + boot_timeout
+        combined = ""
         while time.time() < deadline:
             time.sleep(3)
             logs = subprocess.run(["docker", "logs", cname], capture_output=True, text=True)
@@ -165,20 +199,26 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
                 if m in combined:
                     result["boot_ok"] = True
                     result["matched_done"] = m
+                    result["boot_sec"] = round(time.time() - t_boot, 1)
                     return result
 
-            insp = subprocess.run(["docker", "inspect", "-f", "{{.State.Running}} {{.State.ExitCode}}", cname], capture_output=True, text=True)
+            insp = subprocess.run(
+                ["docker", "inspect", "-f", "{{.State.Running}} {{.State.ExitCode}}", cname],
+                capture_output=True, text=True,
+            )
             state = (insp.stdout or "").strip()
             if state.startswith("false"):
-                result["error"] = f"container exited early ({state}): {combined[-400:]}"
+                result["boot_sec"] = round(time.time() - t_boot, 1)
+                result["error"] = f"container exited early ({state}): {combined[-800:]}"
                 return result
 
+        result["boot_sec"] = round(time.time() - t_boot, 1)
         if not done_markers:
             # If egg has no done marker and stayed running for boot_timeout, mark boot_ok
             result["boot_ok"] = True
             result["matched_done"] = "(container healthy; no done marker configured)"
         else:
-            result["error"] = f"timed out waiting for {done_markers!r}"
+            result["error"] = f"timed out waiting for {done_markers!r}; tail: {combined[-500:]}"
         return result
     except subprocess.TimeoutExpired:
         result["error"] = "timeout expired"
@@ -191,7 +231,7 @@ def verify_single_egg(egg_path: str, install_timeout: int, boot_timeout: int, se
 
 def main():
     parser = argparse.ArgumentParser(description="Live-verify Pelican/Pterodactyl eggs in Docker")
-    parser.add_argument("--egg", help="Verify a single egg JSON path")
+    parser.add_argument("--egg", action="append", help="Verify one or more egg JSON paths")
     parser.add_argument("--category", help="Verify all eggs in a category (e.g. minecraft/java)")
     parser.add_argument("--priority", action="store_true", help="Verify the top 24 priority game eggs")
     parser.add_argument("--install-timeout", type=int, default=600, help="Seconds for install step (default 600)")
@@ -203,7 +243,7 @@ def main():
 
     targets = []
     if args.egg:
-        targets = [args.egg]
+        targets = args.egg
     else:
         with open("catalog.json", "r", encoding="utf-8") as cf:
             cat = json.load(cf)
@@ -223,7 +263,11 @@ def main():
         print(f"[{idx}/{len(targets)}] Testing {path} ...", flush=True)
         res = verify_single_egg(path, args.install_timeout, args.boot_timeout, args.memory, args.port)
         status = "PASS" if (res["install_ok"] and res["boot_ok"]) else "FAIL"
-        print(f"   -> {status} ({res['duration_sec']}s) {res.get('matched_done') or res.get('error') or ''}", flush=True)
+        print(
+            f"   -> {status} (install={res['install_sec']}s, boot={res['boot_sec']}s, total={res['duration_sec']}s) "
+            f"{res.get('matched_done') or res.get('error') or ''}",
+            flush=True,
+        )
         results.append(res)
 
     report = {

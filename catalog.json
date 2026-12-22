@@ -27,7 +27,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/games:arma3",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Arma Reforger",
@@ -41,7 +41,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "AssaultCube",
@@ -55,7 +55,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "BATTALION: Legacy",
@@ -69,7 +69,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Cube 2: Sauerbraten",
@@ -83,7 +83,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "ET Legacy",
@@ -97,7 +97,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Ground Branch",
@@ -111,7 +111,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Holdfast NaW",
@@ -125,7 +125,7 @@
       "min_disk": "20 GB",
       "runtime_image": "bmghosting/pterodactyl-holdfast",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Killing Floor 2",
@@ -139,7 +139,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Mordhau",
@@ -153,7 +153,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Mordhau Wine",
@@ -167,7 +167,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenArena",
@@ -181,7 +181,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Operation Harsh Doorstop",
@@ -195,7 +195,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Pavlov VR",
@@ -209,7 +209,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Post Scriptum",
@@ -223,7 +223,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Quake Live",
@@ -237,7 +237,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SCP:SL",
@@ -251,7 +251,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Soldat",
@@ -265,7 +265,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Squad",
@@ -279,7 +279,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Squad Wine",
@@ -293,7 +293,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Xonotic",
@@ -307,7 +307,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Zandronum",
@@ -321,7 +321,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "alt:V",
@@ -335,7 +335,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/games:altv",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "FiveM",
@@ -349,7 +349,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: FXServer boots up to sv_licenseKey check; needs a Cfx.re license key"
     },
     {
       "name": "Grand Theft Auto Connected",
@@ -363,7 +363,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Multi Theft Auto",
@@ -377,7 +377,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/games:mta",
       "install_image": "ghcr.io/parkervcp/installers:ubuntu",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenMP",
@@ -391,7 +391,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/games:samp",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Rage.MP",
@@ -405,7 +405,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "RageCOOP",
@@ -419,7 +419,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "RedM",
@@ -433,7 +433,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SA-MP",
@@ -447,7 +447,7 @@
       "min_disk": "5 GB",
       "runtime_image": "ghcr.io/parkervcp/games:samp",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "GoMint",
@@ -461,7 +461,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Liteloader Bedrock Dedicated Server",
@@ -475,7 +475,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:wine_staging",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Nukkit",
@@ -489,7 +489,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "PocketmineMP",
@@ -503,7 +503,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "PowerNukkitX",
@@ -517,7 +517,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Vanilla Bedrock",
@@ -531,7 +531,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Vanilla Bedrock ARM64",
@@ -545,7 +545,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:box64",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Attack of the B-Team",
@@ -559,7 +559,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Blightfall",
@@ -573,7 +573,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Cuberite",
@@ -587,7 +587,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "CurseForge Generic",
@@ -601,7 +601,7 @@
       "min_disk": "25 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:java_8",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Fabric",
@@ -610,12 +610,14 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/java/fabric/egg-pterodactyl-fabric.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "Default runtime image reordered to newest Java first"
+      ],
       "min_ram": "6–8 GB",
       "min_disk": "25 GB",
-      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
+      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_25",
       "install_image": "ghcr.io/pelican-eggs/installers:java_11",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Feather",
@@ -631,7 +633,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Folia",
@@ -640,12 +642,14 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/java/folia/egg-pterodactyl-folia.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "PaperMC v2 API (sunset) → fill.papermc.io v3"
+      ],
       "min_ram": "4 GB",
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "FTB Server",
@@ -659,7 +663,7 @@
       "min_disk": "25 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_21",
       "install_image": "ghcr.io/pelican-eggs/yolks:java_21",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Glowstone",
@@ -675,7 +679,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:java_8",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Hexxit",
@@ -689,7 +693,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Ketting",
@@ -703,7 +707,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_17",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Krypton",
@@ -719,7 +723,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Limbo",
@@ -733,7 +737,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_17",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Magma",
@@ -747,7 +751,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Modrinth Generic",
@@ -761,7 +765,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:java_17",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "MohistMC",
@@ -775,7 +779,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "NanoLimbo",
@@ -789,7 +793,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "NeoForge",
@@ -803,7 +807,7 @@
       "min_disk": "25 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Paper",
@@ -815,9 +819,9 @@
       "fixes": [],
       "min_ram": "4 GB",
       "min_disk": "15 GB",
-      "runtime_image": "ghcr.io/pterodactyl/yolks:java_21",
+      "runtime_image": "ghcr.io/pterodactyl/yolks:java_25",
       "install_image": "ghcr.io/pterodactyl/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Purpur",
@@ -826,12 +830,14 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/java/purpur/egg-pterodactyl-purpur.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "Default runtime image reordered to newest Java first"
+      ],
       "min_ram": "4 GB",
       "min_disk": "15 GB",
-      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
+      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_25",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Purpur-Geyser-Floodgate",
@@ -845,7 +851,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Quilt",
@@ -859,7 +865,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:java_21",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Spigot",
@@ -873,7 +879,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: BuildTools install needs Java 25 for latest MC; install image is Java 21"
     },
     {
       "name": "Sponge",
@@ -887,7 +893,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_21",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SpongeForge",
@@ -903,7 +909,7 @@
       "min_disk": "25 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:java_8",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tekkit",
@@ -917,7 +923,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tekkit 2",
@@ -931,7 +937,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tekkit Classic",
@@ -945,7 +951,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tekkit Legends",
@@ -959,7 +965,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tekkit SMP",
@@ -973,7 +979,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The 1.12.2 Pack",
@@ -987,7 +993,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The 1.7.10 Pack",
@@ -1001,7 +1007,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Vanilla Minecraft",
@@ -1013,9 +1019,9 @@
       "fixes": [],
       "min_ram": "4 GB",
       "min_disk": "15 GB",
-      "runtime_image": "ghcr.io/pterodactyl/yolks:java_21",
+      "runtime_image": "ghcr.io/pterodactyl/yolks:java_25",
       "install_image": "ghcr.io/pterodactyl/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "VanillaCord",
@@ -1029,7 +1035,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
       "install_image": "ghcr.io/pelican-eggs/installers:java_8",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Always Auth",
@@ -1043,7 +1049,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_21",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Travertine",
@@ -1052,12 +1058,15 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/proxy/java/travertine/egg-pterodactyl-travertine.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "PaperMC v2 API (sunset) → fill.papermc.io v3",
+        "Default runtime image reordered to newest Java first"
+      ],
       "min_ram": "1 GB",
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Velocity",
@@ -1066,12 +1075,15 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/proxy/java/velocity/egg-pterodactyl-velocity.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "PaperMC v2 API (sunset) → fill.papermc.io v3",
+        "Default runtime image reordered to newest Java first"
+      ],
       "min_ram": "1 GB",
       "min_disk": "2 GB",
-      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
+      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_25",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "VIAaaS",
@@ -1085,7 +1097,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "ViaProxy",
@@ -1099,7 +1111,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_21",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Waterdog",
@@ -1113,7 +1125,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Waterdog PE",
@@ -1127,7 +1139,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:java_11",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Waterfall",
@@ -1136,12 +1148,15 @@
       "upstream_repo": "pelican-eggs/minecraft",
       "upstream_path": "minecraft/proxy/java/waterfall/egg-pterodactyl-waterfall.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "PaperMC v2 API (sunset) → fill.papermc.io v3",
+        "Default runtime image reordered to newest Java first"
+      ],
       "min_ram": "1 GB",
       "min_disk": "2 GB",
-      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_8",
+      "runtime_image": "ghcr.io/pelican-eggs/yolks:java_17",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Astroneer Dedicated Server",
@@ -1155,7 +1170,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Avorion",
@@ -1169,7 +1184,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Barotrauma",
@@ -1183,7 +1198,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "BeamMP Servers",
@@ -1197,7 +1212,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Brickadia",
@@ -1211,7 +1226,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "ClassiCube(MGC)",
@@ -1225,7 +1240,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Clusterio",
@@ -1239,7 +1254,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:nodejs_18",
       "install_image": "node:21-bookworm-slim",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Core Keeper",
@@ -1253,7 +1268,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: Install OK; Unity runtime segfaulted under xvfb on test VPS"
     },
     {
       "name": "Cubic Odyssey",
@@ -1267,7 +1282,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:wine_latest",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "DDNet",
@@ -1281,7 +1296,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "DDRaceNetwork",
@@ -1295,7 +1310,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Factorio",
@@ -1309,7 +1324,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Factorio ARM64",
@@ -1323,7 +1338,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:box64",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Factorio-ModUpdate",
@@ -1337,7 +1352,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Foundry",
@@ -1351,7 +1366,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Foundry VTT",
@@ -1365,7 +1380,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:nodejs_18",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "KissMP Server",
@@ -1379,7 +1394,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "KSP DMP",
@@ -1393,7 +1408,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Mindustry",
@@ -1402,12 +1417,14 @@
       "upstream_repo": "pelican-eggs/games-standalone",
       "upstream_path": "games-standalone/mindustry/egg-pterodactyl-mindustry.json",
       "converted_from_plcn": false,
-      "fixes": [],
+      "fixes": [
+        "Runtime image Java 11 → Java 17/21"
+      ],
       "min_ram": "2–4 GB",
       "min_disk": "10 GB",
-      "runtime_image": "ghcr.io/parkervcp/yolks:java_11",
+      "runtime_image": "ghcr.io/parkervcp/yolks:java_17",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Minetest",
@@ -1421,7 +1438,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/games:minetest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Necesse",
@@ -1435,7 +1452,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenRA",
@@ -1449,7 +1466,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenRA - Dune2000",
@@ -1463,7 +1480,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenRA - Tiberian Dawn",
@@ -1477,7 +1494,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenRCT2",
@@ -1491,7 +1508,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "OpenTTD",
@@ -1505,7 +1522,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "alpine:latest",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rimworld Together",
@@ -1519,7 +1536,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_7",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rimworld: Open World",
@@ -1533,7 +1550,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_3.1",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Satisfactory",
@@ -1547,7 +1564,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Space Engineers",
@@ -1561,7 +1578,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Space Engineers - Torch Server",
@@ -1575,7 +1592,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Starbound",
@@ -1589,7 +1606,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "starmade",
@@ -1603,7 +1620,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:java_16",
       "install_image": "eclipse-temurin:16-jdk-focal",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Stationeers",
@@ -1617,7 +1634,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Stationeers (BepInEx)",
@@ -1631,7 +1648,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Stormworks: Build and Rescue",
@@ -1645,7 +1662,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Teeworlds",
@@ -1659,7 +1676,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Terraria Vanilla",
@@ -1673,7 +1690,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "tModloader",
@@ -1687,7 +1704,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_8",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "tshock",
@@ -1701,7 +1718,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_6",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "tshock legacy",
@@ -1715,7 +1732,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Vintage Story",
@@ -1729,7 +1746,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:dotnet_10",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Wurm Unlimited",
@@ -1743,7 +1760,7 @@
       "min_disk": "10 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Black Mesa",
@@ -1757,7 +1774,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Counter-Strike 2",
@@ -1771,7 +1788,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:sniper",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Counter-Strike: Source",
@@ -1785,7 +1802,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "CS2D",
@@ -1799,7 +1816,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Custom HLDS Engine Game",
@@ -1813,7 +1830,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Custom ReHLDS Engine Game",
@@ -1827,7 +1844,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Garry's Mod - Reworked",
@@ -1841,7 +1858,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: Install OK; no 'gameserver Steam ID' ready log without a Steam GSLT (STEAM_ACC)"
     },
     {
       "name": "Insurgency: Sandstorm",
@@ -1855,7 +1872,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "nmrih",
@@ -1869,7 +1886,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Open Fortress",
@@ -1883,7 +1900,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:games_source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Team Fortress 2",
@@ -1897,7 +1914,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/pterodactyl/games:source",
       "install_image": "ghcr.io/pterodactyl/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: Install OK; SteamAPI_Init did not finish without a Steam GSLT"
     },
     {
       "name": "Team Fortress 2 Classic",
@@ -1911,7 +1928,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Among Us - Impostor Server",
@@ -1925,7 +1942,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_8",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Archean",
@@ -1939,7 +1956,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:ubuntu",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "BetterCrewlink Server",
@@ -1953,7 +1970,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:nodejs_16",
       "install_image": "node:16-bookworm",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Clone Hero",
@@ -1967,7 +1984,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Crewlink server",
@@ -1981,7 +1998,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:nodejs_16",
       "install_image": "node:16-bookworm",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Daggerfall Online",
@@ -1995,7 +2012,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:nodejs_26",
       "install_image": "node:22-trixie-slim",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Hogwarp",
@@ -2009,7 +2026,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "LAC-Online Public Server",
@@ -2023,7 +2040,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "LeagueSandbox",
@@ -2039,7 +2056,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_6",
       "install_image": "mcr.microsoft.com/dotnet/sdk:6.0",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "mohaa",
@@ -2053,7 +2070,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:mohaa",
       "install_image": "ghcr.io/parkervcp/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Nazi Zombies: Portable",
@@ -2067,7 +2084,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Nazi Zombies: Portable",
@@ -2081,7 +2098,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Neverwinter Nights: Enhanced Edition",
@@ -2095,7 +2112,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Path Of Titans",
@@ -2109,7 +2126,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SkyrimTogether",
@@ -2123,7 +2140,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:ubuntu",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Space Station 14",
@@ -2137,7 +2154,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_10",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SuperTuxKart",
@@ -2151,7 +2168,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tachyon",
@@ -2165,7 +2182,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pterodactyl/yolks:java_11",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Battle for Wesnoth",
@@ -2179,7 +2196,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:thebattleforwesnoth",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tiny Block Server",
@@ -2193,7 +2210,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Trackmania (2020)",
@@ -2207,7 +2224,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Urban Terror",
@@ -2221,7 +2238,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Veloren",
@@ -2235,7 +2252,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:ubuntu",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Venice Unleashed",
@@ -2249,7 +2266,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Wine Generic",
@@ -2263,7 +2280,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_devel",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "American Truck Simulator Dedicated Server",
@@ -2277,7 +2294,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Assetto Corsa",
@@ -2291,7 +2308,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Assetto Corsa (Freeroam + AI)",
@@ -2305,7 +2322,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_8",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Astro Colony",
@@ -2319,7 +2336,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Citadel: Forged with Fire",
@@ -2333,7 +2350,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Colony Survival",
@@ -2347,7 +2364,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "CryoFall",
@@ -2361,7 +2378,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:dotnet_6",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Dead Matter",
@@ -2375,7 +2392,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Euro Truck Simulator 2 Dedicated server",
@@ -2389,7 +2406,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Fof",
@@ -2403,7 +2420,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Iosoccer server",
@@ -2417,7 +2434,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Left 4 Dead",
@@ -2431,7 +2448,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Left 4 Dead 2",
@@ -2445,7 +2462,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Midnight Ghost Hunt",
@@ -2459,7 +2476,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Modiverse",
@@ -2473,7 +2490,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Mount & Blade II: Bannerlord",
@@ -2487,7 +2504,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "NeosVR",
@@ -2501,7 +2518,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Night Of The Dead",
@@ -2515,7 +2532,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "No Love Lost",
@@ -2529,7 +2546,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Nova-Life: Amboise",
@@ -2543,7 +2560,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Onset",
@@ -2557,7 +2574,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Portal Knights",
@@ -2571,7 +2588,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Puck",
@@ -2585,7 +2602,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "QANGA",
@@ -2599,7 +2616,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Resonite",
@@ -2613,7 +2630,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:dotnet",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Risk of Rain 2",
@@ -2627,7 +2644,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "RuneScape: Dragonwilds",
@@ -2641,7 +2658,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Solace Crafting",
@@ -2655,7 +2672,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Sons Of The Forest",
@@ -2669,7 +2686,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "StarRupture",
@@ -2683,7 +2700,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Sven Co-op",
@@ -2697,7 +2714,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Swords 'n Magic and Stuff",
@@ -2711,7 +2728,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:wine_latest",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "TerraTech Worlds",
@@ -2725,7 +2742,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Bus",
@@ -2739,7 +2756,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Front",
@@ -2753,7 +2770,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Isle",
@@ -2767,7 +2784,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Lord of the Rings: Return to Moria",
@@ -2781,7 +2798,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Lord of the Rings: Return to Moria",
@@ -2795,7 +2812,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Ship: Murder Party",
@@ -2809,7 +2826,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Tower Unite",
@@ -2823,7 +2840,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Wreckfest 2",
@@ -2837,7 +2854,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:wine_latest",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Zombie Survival Game Online",
@@ -2851,7 +2868,7 @@
       "min_disk": "15 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "7 Days To Die",
@@ -2865,7 +2882,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Abiotic Factor",
@@ -2879,7 +2896,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:proton",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "ARK: Survival Ascended",
@@ -2893,7 +2910,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Ark: Survival Evolved",
@@ -2907,7 +2924,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "DayZ",
@@ -2921,7 +2938,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/games:dayz",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Don't Starve Together",
@@ -2935,7 +2952,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Eco",
@@ -2949,7 +2966,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:dotnet",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Empyrion: Galactic Survival",
@@ -2963,7 +2980,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Enshrouded",
@@ -2977,7 +2994,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:proton",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Frozen Flame",
@@ -2991,7 +3008,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "HumanitZ",
@@ -3005,7 +3022,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Hurtworld",
@@ -3019,7 +3036,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Longvinter",
@@ -3033,7 +3050,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Myth of Empires",
@@ -3047,7 +3064,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Nightingale",
@@ -3061,7 +3078,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "No One Survived",
@@ -3075,7 +3092,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Palworld",
@@ -3089,7 +3106,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Palworld Proton",
@@ -3103,7 +3120,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "PixARK",
@@ -3117,7 +3134,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_devel",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Plains of Pain",
@@ -3131,7 +3148,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Project Zomboid",
@@ -3145,7 +3162,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: Install OK; runtime OOM-killed at 2.5 GB on a 4 GB VPS (needs 4 GB+ server RAM and ADMIN_PASSWORD)"
     },
     {
       "name": "Rising World Java Legacy",
@@ -3159,7 +3176,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:java_8",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rising World Unity",
@@ -3173,7 +3190,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/games:source",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rust",
@@ -3187,7 +3204,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pelican-eggs/games:rust",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rust Autowipe",
@@ -3201,7 +3218,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pterodactyl/games:rust",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Rust Staging",
@@ -3215,7 +3232,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pterodactyl/games:rust",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Single Player Tarkov",
@@ -3229,7 +3246,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:ubuntu",
       "install_image": "ghcr.io/parkervcp/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Smalland: Survive the Wilds",
@@ -3243,7 +3260,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Soulmask",
@@ -3257,7 +3274,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/pelican-eggs/steamcmd:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "SourceCoop",
@@ -3271,7 +3288,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Stay In Tarkov",
@@ -3285,7 +3302,7 @@
       "min_disk": "30–50 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Subnautica",
@@ -3299,7 +3316,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:mono_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "The Forest",
@@ -3313,7 +3330,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Unturned",
@@ -3327,7 +3344,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "V Rising",
@@ -3341,7 +3358,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "V Rising BepInEx",
@@ -3355,7 +3372,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_staging",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Valheim",
@@ -3369,7 +3386,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/games:valheim",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "Valheim BepINex",
@@ -3383,7 +3400,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/games:valheim",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Valheim Plus Mod",
@@ -3397,7 +3414,7 @@
       "min_disk": "20–40 GB",
       "runtime_image": "ghcr.io/parkervcp/games:valheim",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "VEIN",
@@ -3411,7 +3428,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:debian",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Voyagers of Nera",
@@ -3425,7 +3442,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/yolks:wine_latest",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Windrose",
@@ -3439,7 +3456,7 @@
       "min_disk": "20 GB",
       "runtime_image": "ghcr.io/parkervcp/steamcmd:proton",
       "install_image": "ghcr.io/parkervcp/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "Mumble Server",
@@ -3453,7 +3470,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:voice_mumble",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "TeamSpeak 3",
@@ -3467,7 +3484,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Live-verified on NodeRings VPS (2026-12-22)"
     },
     {
       "name": "TeamSpeak 3 (ARM64)",
@@ -3481,7 +3498,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:box64",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     },
     {
       "name": "TeamSpeak 6",
@@ -3495,7 +3512,7 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:alpine",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated — live test: Install OK; needs TSSERVER_LICENSE_ACCEPTED=accept (default 'deny') to start"
     },
     {
       "name": "TS3 Manager",
@@ -3509,7 +3526,8 @@
       "min_disk": "2 GB",
       "runtime_image": "ghcr.io/pelican-eggs/yolks:debian",
       "install_image": "ghcr.io/pelican-eggs/installers:debian",
-      "status": "Schema & image validated — live VPS test queued"
+      "status": "Schema & image validated"
     }
-  ]
+  ],
+  "live_verified": 16
 }
